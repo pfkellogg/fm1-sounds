@@ -107,6 +107,30 @@
    "id": "piano",
    "name": "Grand Piano",
    "credit": "Salamander Grand Piano (Yamaha C5) by Alexander Holm, CC-BY 3.0"
+  },
+  {
+   "id": "altoflute",
+   "name": "Alto Flute"
+  },
+  {
+   "id": "bassflute",
+   "name": "Bass Flute"
+  },
+  {
+   "id": "contrabassflute",
+   "name": "Contrabass Flute"
+  },
+  {
+   "id": "lowflutes",
+   "name": "Low Flutes"
+  },
+  {
+   "id": "coranglais",
+   "name": "Cor Anglais"
+  },
+  {
+   "id": "bassoon",
+   "name": "Bassoon"
   }
  ]
 }
