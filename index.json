@@ -131,6 +131,38 @@
   {
    "id": "bassoon",
    "name": "Bassoon"
+  },
+  {
+   "id": "modelbass",
+   "name": "Model Bass"
+  },
+  {
+   "id": "funkbass",
+   "name": "Funk Pluck"
+  },
+  {
+   "id": "subbass",
+   "name": "Sub Bass"
+  },
+  {
+   "id": "squelchbass",
+   "name": "Squelch Bass"
+  },
+  {
+   "id": "growlbass",
+   "name": "Growl Bass"
+  },
+  {
+   "id": "pulsebass",
+   "name": "Pulse Bass"
+  },
+  {
+   "id": "rubberbass",
+   "name": "Rubber Bass"
+  },
+  {
+   "id": "fatbass",
+   "name": "Fat Bass"
   }
  ]
 }
