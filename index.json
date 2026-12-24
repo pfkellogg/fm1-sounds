@@ -167,6 +167,22 @@
   {
    "id": "berlinbass",
    "name": "Berlin Bass"
+  },
+  {
+   "id": "modviolin",
+   "name": "Modeled Violin"
+  },
+  {
+   "id": "modviola",
+   "name": "Modeled Viola"
+  },
+  {
+   "id": "modcello",
+   "name": "Modeled Cello"
+  },
+  {
+   "id": "modbass",
+   "name": "Modeled Double Bass"
   }
  ]
 }
